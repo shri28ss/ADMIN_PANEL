@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+}
+
+.login-box {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.login-box input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+select {
+    padding: 5px;
+}
